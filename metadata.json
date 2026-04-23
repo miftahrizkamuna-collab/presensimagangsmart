@@ -1,0 +1,11 @@
+{
+  "name": "Presensi Magang SMART",
+  "description": "Sistem presensi dan jurnal harian digital cerdas untuk siswa magang.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "Firebase Authentication",
+    "Cloud Firestore"
+  ]
+}
